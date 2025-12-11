@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "type": "rating",
+    "resourceType": "image",
+    "resourcePath": "/resources/images/example1.jpg",
+    "question": "How age-friendly is this UI? (1-5 Stars)",
+    "options": null
+  },
+  {
+    "id": 2,
+    "type": "choice",
+    "resourceType": "html",
+    "resourcePath": "/resources/html/example2.html",
+    "question": "Which element is most difficult to read?",
+    "options": ["A. Title", "B. Button", "C. Menu", "D. Footer"]
+  },
+  {
+    "id": 3,
+    "type": "boolean",
+    "resourceType": "image",
+    "resourcePath": "/resources/images/example3.jpg",
+    "question": "Is the font size large enough?",
+    "options": null
+  }
+]
